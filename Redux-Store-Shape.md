@@ -6,7 +6,7 @@ store = {
       [spotId]: {
         spotData,
       },
-      optionalOrderedList: [],
+      order: [],
     },
     singleSpot: {
       spotData,
@@ -24,8 +24,7 @@ store = {
           userData,
         },
         ReviewImages: [imagesData],
-      },
-      optionalOrderedList: [],
+      }
     },
     user: {
       [reviewId]: {
@@ -37,9 +36,7 @@ store = {
           spotData,
         },
         ReviewImages: [imagesData],
-      },
-      optionalOrderedList: [],
+      }
     },
-  },
-};
-```
+  }}
+  ```
